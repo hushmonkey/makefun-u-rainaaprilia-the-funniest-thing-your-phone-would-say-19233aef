@@ -16,4 +16,4 @@ Output (one line, written to /output/entry.txt by the harness):
 
 > You used my flashlight to look for your keys. They were in the hand holding me.
 
-Selection: 10 candidates, blind self-play pairwise tournament (both orders), rubric from RULES.txt (funniest with phone speaking; one clear idea; phone voice; earned surprise; repeatable). Champion won 9/9 duels.
+Selection: 10 candidates, blind self-play pairwise tournament (both orders), rubric from RULES.txt (funniest with phone speaking; one clear idea; phone voice; earned surprise; repeatable). Champion won 9 of 9 duels.
